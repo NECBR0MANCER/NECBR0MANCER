@@ -15,11 +15,13 @@
 <br>
 <br>
 <br>
- <p align="center"> ${\text{\color{#D760B7} click below 2 sign ata ﹢ such !　}}$
+ <p align="center"> ${\text{\color{#D760B7} links !　}}$
 <div align="center">
 
-  <a href="https://rentry.co/fawnfleck"><img alt="links" src="https://i.postimg.cc/8CqzMFYN/devin3.png" /></a>
+  [ata](https://devinwolf.atabook.org/)　ᵒ　[straw](https://fawnfleck.straw.page)　ᵒ　[fluffle](https://fluffle.cc/ferns)
 
   ![label](https://komarev.com/ghpvc/?username=chanceglazer&color=F76ABC&label=comments)
 </div>⠀⠀⠀⠀
+<br>
+<br>
   <p align="center"> <img alt="divider" src="https://i.postimg.cc/6qTfDvMN/div2.png" />
